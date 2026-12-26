@@ -1,0 +1,13 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "GPT ur pretty good with visualization, layout me how poteto works, the part where Lauren Tan made it sorts request into categories and decide what skill to access\n\n1 question from me is does she stored all into a SKILL.md which i doubt it would take a lot of tokens to read it or she did it better"
+    },
+
+    {
+      "role": "assistant",
+      "content": "You're asking about Lauren Tan's pstack, specifically /poteto-mode — the part that acts like an intelligent task router, identifies what kind of work you've requested, and decides which workflow or skills to activate.\n\nAnd your suspicion is correct: putting every instruction, workflow, and skill into one enormous SKILL.md would be a terrible design.\n\nIn fact, Lauren's architecture is interesting precisely because it separates task classification, workflow instructions, and individual skills into different layers.\n\nLet's break it down."
+    }
+  ]
+}
