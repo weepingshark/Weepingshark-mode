@@ -1,1 +1,1 @@
-# Agent-skills
+# Weepingshark-mode
