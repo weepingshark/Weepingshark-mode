@@ -1,0 +1,31 @@
+flowchart TD
+    REQ([User request]) --> ROUTER[Task Router]
+    ROUTER --> KIND{Request type?}
+
+    subgraph ENG[Engineer]Markdown Preview Mermaid Support
+        CODER[Coder] --> TESTER[Tester]
+        TESTER -->|tests fail| CODER
+    end
+
+    subgraph WRI[Writer]
+        DRAFT[Drafter] --> EDIT[Editor]
+    end
+
+    subgraph FIX[Bug Fixer]
+        DEBUG[Debugger] --> PATCH[Patcher]
+    end
+
+    KIND -->|feature| CODER
+    KIND -->|text| DRAFT
+    KIND -->|bug| DEBUG
+
+    TESTER -->|tests pass| REVIEW{Reviewer approves?}
+    EDIT --> REVIEW
+    PATCH --> REVIEW
+
+    REVIEW -->|no, retries left| ROUTER
+    REVIEW -->|no, limit reached| HUMAN([Escalate to user])
+    REVIEW -->|yes| OUT([Final output])
+
+    MEM[(Project memory)] -.->|context| ROUTER
+    OUT -.->|save result| MEM
