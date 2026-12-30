@@ -9,3 +9,7 @@ __pycache__/
 .vscode
 mp-skills/
 pskills/
+*.pdf
+node_modules/
+.DS_Store
+Thumbs.db

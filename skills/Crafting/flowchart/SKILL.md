@@ -1,11 +1,13 @@
 ---
 name: flowchart
-description: Flowcharts that trace how a system works, in ASCII or Mermaid. Use when the user asks for a flowchart or system diagram, or wants to see how the parts of a system, pipeline, architecture or codebase connect.
+description: Flowcharts that trace how a system works, in ASCII or Mermaid. Use when the user asks for a flowchart or system diagram, or wants to see how the parts of a system, pipeline, workflow, architecture or codebase connect.
 ---
 
 # Flowchart
 
-A good flowchart is **traceable**: a reader can put a finger on the entry point and follow arrows through every component to an exit, without guessing.
+A good flowchart is **traceable**: a reader can put a finger on the entry point and follow arrows through every component to an exit, without guessing. Also don't print out the thinking and researching process unless user ask
+
+
 
 ## Steps
 
@@ -60,7 +62,7 @@ Quote labels containing brackets or punctuation: `F["parse(input)"]`. Avoid `end
 
 ### 4. Explain the components
 
-Under the chart, add one bullet per component, in flow order: `Name: its job`. One line each, names matching the chart exactly.
+Under the chart, add one bullet per component, in flow order: `Name: its job` (make sure to explain it concisely and as simply as possible). One line each, names matching the chart exactly.
 
 ### 5. Trace it
 
@@ -102,6 +104,8 @@ Fix and re-trace until all four hold.
 - Bug Fixer: repairs faults; Debugger finds the cause, Patcher fixes it.
 
 ## Mermaid example
+
+Do me a favour, if you were to print out raw Mermaid code, just switch to ASCII
 
 The same system after adding a review loop and shared memory, which makes it too tangled for ASCII.
 
